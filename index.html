@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login Clínica</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="login-box">
+
+<!-- FORMULARIO -->
+<div class="login-left">
+
+<h2 class="logo">🏥 Clínica de Fisioterapia</h2>
+
+<h1>Inicia sesión</h1>
+<p>Ingresa los datos que registraste</p>
+
+<label>Correo electrónico</label>
+<input id="email" type="text" placeholder="nombre@correo.com">
+<p id="emailError" class="error"></p>
+
+<label>Contraseña</label>
+
+<div class="password-container">
+    <input id="password" type="password" placeholder="Mínimo 8 caracteres">
+
+    <span class="toggle" onclick="togglePassword()">👁</span>
+</div>
+
+<p id="passError" class="error"></p>
+
+<p id="passError" class="error"></p>
+
+<a href="#" class="forgot">¿Olvidaste tu contraseña?</a>
+
+<button onclick="validarLogin()">Iniciar sesión</button>
+
+<p class="register">
+¿No tienes cuenta? <a href="#">Regístrate</a>
+</p>
+
+</div>
+
+
+<div class="login-right">
+
+<h2>¡Bienvenido de nuevo!</h2>
+<p>Nos alegra verte otra vez</p>
+
+<img src="clinica-de-fisioterapia.jpeg" alt="">
+
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
